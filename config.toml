@@ -1,0 +1,9 @@
+project_id = "mp-voteradda"
+[api]
+enabled = true
+[db]
+major_version = 15
+[auth]
+enabled = true
+[auth.email]
+enable_signup = false
